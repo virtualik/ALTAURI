@@ -92,7 +92,7 @@ Build artifacts are placed in `bin/` (see `project.xml` for target configuration
 
 **Contacts and wires.** Atoms communicate through **contacts**: when a contact's value changes, the change propagates along wires to every connected input. The runtime is a fixed-timestep 60 Hz tick engine with a prioritized scheduler (user input → logic → UI), so propagation never blocks the interface.
 
-**Blueprints.** A schematic is a *blueprint* — a JSON structure that is the single source of truth for what the program is. Projects are saved as `.altauri` files; reusable schematics are loaded from `.atom` files. Composite atoms (**Assemblies**) nest other atoms inside themselves, so a tested fragment becomes a new building block.
+**Blueprints.** A schematic is a *blueprint* — a JSON structure that is the single source of truth for what the program is. Projects are saved as Selfrun.atom in the ALTAURI folder inside your Documents (app storage on Android); reusable schematics are stored in ALTAURI/Library as .atom files. Composite atoms (**Assemblies**) nest other atoms inside themselves, so a tested fragment becomes a new building block.
 
 **Dual view.** The same blueprint is shown two ways: the **editor** (design surface) and the **device panel** (live widgets). One key press switches between building the instrument and using it.
 
