@@ -4,6 +4,12 @@
 
 ALTAURI is an open-source runtime and file format built on one proposition: **a computational graph can be the program itself — not a picture of a program.**
 
+ALTAURI is an experimental **Graph Virtual Machine**: the typed Atoms are its
+instruction set, the graph is the program, and the Blueprint is the one
+representation that serves every stage of a program's life — the source of
+truth you edit, the code the runtime executes, the file on disk, and the
+artifact you distribute.
+
 Place typed **Atoms** on a schematic. Connect their contacts with wires. Press **Export**.
 
 The result is not a workflow, not a script, and not a project that requires another programming environment. **It is the application: a standalone executable produced from the graph.** The graph is not transpiled into source code — the exported executable carries the graph and runs it directly.
